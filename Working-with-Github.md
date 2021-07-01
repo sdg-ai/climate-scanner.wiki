@@ -27,7 +27,7 @@ open .gitignore file and add the folder and file names that should get ignored, 
 
 ALWAYS when start to work:
 
-*Make sure that you are in master branch and fetch upstream to get latest updates from cognism GitHub:*
+*Make sure that you are in master branch and fetch upstream to get latest updates from ai-sdg GitHub:*
 
 ```
 git checkout master
@@ -129,7 +129,7 @@ git commit -m “my message”
 git push --set-upstream origin <branch_name>
 ```
 
-*Once you have everything in your GitHub fork that you want to give to review for merging with Cognism GitHub, send pull request:*
+*Once you have everything in your GitHub fork that you want to give to review for merging with sdg-ai GitHub, send pull request:*
 
 Open your fork on GitHub, select the branch, and send a pull request
 
